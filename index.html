@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroSky ✈️ Compagnie Aérienne</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+</head>
+<body>
+
+
+    <!-- ========== LOADER ========== -->
+    <div class="loader-overlay" id="loaderOverlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="container navbar">
+            <div class="logo" id="logoHome">
+                <i class="fas fa-plane"></i>Aero<span>Sky</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="nav-link active" data-page="home">Accueil</a></li>
+                <li><a class="nav-link" data-page="services">Services</a></li>
+                <li><a class="nav-link" data-page="destinations">Destinations</a></li>
+                <li><a class="nav-link" data-page="team">Équipe</a></li>
+                <li><a class="nav-link" data-page="about">À propos</a></li>
+                <li><a class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== PAGES ========== -->
+
+    <!-- PAGE ACCUEIL -->
+    <section class="page active" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Voyagez plus <br><span>haut, plus loin</span></h1>
+                <p>Découvrez une expérience de vol d'exception avec AeroSky. Confort, sécurité et ponctualité au cœur de notre ADN.</p>
+                <div class="btn-group">
+                    <button class="btn btn-primary page-btn" data-page="contact"><i class="fas fa-ticket-alt"></i> Réservez maintenant</button>
+                    <button class="btn btn-outline page-btn" data-page="services">Nos services</button>
+                </div>
+                <div class="stats">
+                    <div>
+                        <h3>150+</h3>
+                        <p>Destinations</p>
+                    </div>
+                    <div>
+                        <h3>98%</h3>
+                        <p>Ponctualité</p>
+                    </div>
+                    <div>
+                        <h3>4.9★</h3>
+                        <p>Satisfaction client</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-plane-departure"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE SERVICES -->
+    <section class="page" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos <span>Services</span></h2>
+                <div class="bar"></div>
+                <p>Des solutions sur mesure pour tous vos besoins de voyage et de logistique aérienne.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Vols Affaires</h3>
+                    <p>Jets privés et cabines premium pour un voyage d'affaires productif et confortable.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-umbrella-beach"></i>
+                    <h3>Vols Touristiques</h3>
+                    <p>Des forfaits vacances clé en main vers les plus belles destinations du monde.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-box"></i>
+                    <h3>Fret & Cargo</h3>
+                    <p>Transport de marchandises rapide et sécurisé, avec suivi en temps réel.</p>
+                </div>
+            </div>
+            <div style="text-align:center; margin-top:40px;">
+                <button class="btn btn-primary page-btn" data-page="contact">Demander un devis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE DESTINATIONS -->
+    <section class="page" id="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Destinations <span>de rêve</span></h2>
+                <div class="bar"></div>
+                <p>Partez à l'aventure vers les plus grandes capitales mondiales.</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop" alt="Paris">
+                    <div class="dest-info">
+                        <h3>🇫🇷 Paris</h3>
+                        <p>La Ville Lumière vous attend.</p>
+                        <div class="price">À partir de 450€</div>
+                        <button class="btn btn-primary page-btn" data-page="contact" style="margin-top:15px; padding:10px 20px; font-size:0.8rem;">Réserver</button>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=600&h=400&fit=crop" alt="New York">
+                    <div class="dest-info">
+                        <h3>🇺🇸 New York</h3>
+                        <p>Le rythme effréné de Big Apple.</p>
+                        <div class="price">À partir de 720€</div>
+                        <button class="btn btn-primary page-btn" data-page="contact" style="margin-top:15px; padding:10px 20px; font-size:0.8rem;">Réserver</button>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?w=600&h=400&fit=crop" alt="Tokyo">
+                    <div class="dest-info">
+                        <h3>🇯🇵 Tokyo</h3>
+                        <p>Entre tradition et modernité.</p>
+                        <div class="price">À partir de 890€</div>
+                        <button class="btn btn-primary page-btn" data-page="contact" style="margin-top:15px; padding:10px 20px; font-size:0.8rem;">Réserver</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE ÉQUIPE (NOUVEAU) -->
+    <section class="page" id="team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre <span>Équipe</span></h2>
+                <div class="bar"></div>
+                <p>Des professionnels passionnés à votre service.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=500&fit=crop&crop=center" alt="Captain">
+                    <div class="info">
+                        <h3>Jean Dupont</h3>
+                        <p>Commandant de bord</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&crop=center" alt="Pilot">
+                    <div class="info">
+                        <h3>Sophie Martin</h3>
+                        <p>Chef pilote</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=400&h=500&fit=crop&crop=center" alt="Flight Attendant">
+                    <div class="info">
+                        <h3>Marc Lefèvre</h3>
+                        <p>Chef de cabine</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&h=500&fit=crop&crop=center" alt="Engineer">
+                    <div class="info">
+                        <h3>Claire Dubois</h3>
+                        <p>Ingénieure maintenance</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE À PROPOS -->
+    <section class="page" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Pourquoi <span>AeroSky</span> ?</h2>
+                <p>Depuis plus de 15 ans, AeroSky incarne l'excellence dans le ciel. Nous combinons technologie de pointe, équipages expérimentés et un engagement sans faille envers la sécurité.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Flotte moderne et éco-responsable</li>
+                    <li><i class="fas fa-check-circle"></i> Personnel navigant multilingue</li>
+                    <li><i class="fas fa-check-circle"></i> Assistance 24h/24, 7j/7</li>
+                    <li><i class="fas fa-check-circle"></i> Programme de fidélité exclusif</li>
+                </ul>
+                <br>
+                <button class="btn btn-primary page-btn" data-page="contact">Rejoignez l'aventure</button>
+            </div>
+            <div class="about-image">
+                <i class="fas fa-plane"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE CONTACT -->
+    <section class="page" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contactez-<span>nous</span></h2>
+                <div class="bar"></div>
+                <p>Une question ? Un devis ? Notre équipe est à votre écoute.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Parlons de votre prochain vol</h3>
+                    <p>Que vous voyagiez pour le plaisir ou pour les affaires, nous trouvons la solution idéale.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>RVA, KOLWEZI</div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>+243 099 456 365</div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>contact@aerosky.aero</div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Votre nom complet" required>
+                    <input type="email" placeholder="Votre adresse email" required>
+                    <input type="text" placeholder="Sujet (ex: Réservation, Devis)">
+                    <textarea placeholder="Votre message..." required></textarea>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CARROUSEL (intégré en dehors des pages, visible en permanence sous l'accueil) ========== -->
+    <section class="carousel-section" id="carouselSection">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos <span>vols en images</span></h2>
+                <div class="bar"></div>
+                <p>Découvrez l'excellence AeroSky à travers nos cabines et destinations.</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-slides" id="carouselSlides">
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&h=600&fit=crop');">
+                        <div class="carousel-caption">
+                            <h3>Cabine Affaires</h3>
+                            <p>Confort et élite à bord de nos jets.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1200&h=600&fit=crop');">
+                        <div class="carousel-caption">
+                            <h3>Vue imprenable</h3>
+                            <p>Survolez les plus beaux paysages.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&h=600&fit=crop');">
+                        <div class="carousel-caption">
+                            <h3>Destination paradisiaque</h3>
+                            <p>Atterrissez dans des lieux de rêve.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&h=600&fit=crop');">
+                        <div class="carousel-caption">
+                            <h3>Équipe professionnelle</h3>
+                            <p>Des experts à votre service.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="carouselPrev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="carouselNext"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>&copy; 2026 <span>AeroSky</span> Compagnie Aérienne.<br> <small>Designé avec <i class="fas fa-heart" style="color: #f5c518;"></i> et des couleurs fortes.</small></p>
+        </div>
+    </footer>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="script.js" defer></script>
+</body>
+</html>
